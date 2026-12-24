@@ -12,12 +12,12 @@ A Netflix-inspired frontend web application built using HTML and CSS.
 - Smooth hover effects
 
 ## 🌐 Live Demo
-[View Live Website](YOUR_DEPLOYED_LINK)
+[View Live Website](https://netflix-clone.divyanshuu.workers.dev/)
 
 ## 🚀 Run Locally
 1. Clone the repository:
    ```bash
-   git clone YOUR_REPOSITORY_LINK
+   git clone https://github.com/divyanshu433/Netflix_Clone
    ```
 2. Open `index.html` in your browser.
 
