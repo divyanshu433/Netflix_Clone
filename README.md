@@ -1,16 +1,14 @@
 # 🎬 Netflix Clone
 
-A Netflix-inspired frontend web application built using HTML, CSS, and JavaScript.
+A Netflix-inspired frontend web application built using HTML and CSS.
 
 ## 🛠️ Tech Stack
 - HTML5
 - CSS3
-- JavaScript
 
 ## ✨ Features
 - Netflix-inspired UI
 - Responsive design
-- Interactive elements
 - Smooth hover effects
 
 ## 🌐 Live Demo
